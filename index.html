@@ -10,7 +10,6 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
   <style>
-    /* Patrón SVG repetitivo en segundo plano estilo animal print de huellas */
     .bg-patitas-pattern {
       background-color: #f5ebe0;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 100 100'%3E%3Cg fill='%23b08968' fill-opacity='0.15'%3E%3Cpath d='M20 30c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm12 0c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm-18 14c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm24 0c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm-12 4c-5.5 0-10 4.5-10 10 0 6.5 7 13 10 15 3-2 10-8.5 10-15 0-5.5-4.5-10-10-10z'/%3E%3Cpath d='M70 70c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm12 0c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm-18 14c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm24 0c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm-12 4c-5.5 0-10 4.5-10 10 0 6.5 7 13 10 15 0-5.5-4.5-10-10-10z' transform='rotate(25 70 80)'/%3E%3C/g%3E%3C/svg%3E");
@@ -23,10 +22,9 @@
   <header class="w-full bg-[#8c5e3c] border-b-4 border-[#5c3d2e] shadow-xl">
     <div class="max-w-7xl mx-auto px-4 h-56 flex items-center justify-between">
       
-      <!-- MITAD IZQUIERDA: Visor visual automático de 3 segundos (no interactivo) -->
+      <!-- MITAD IZQUIERDA: Visor visual automático -->
       <div class="w-1/2 h-full py-4 pr-4 flex items-center">
         <div class="relative w-full h-full rounded-2xl overflow-hidden shadow-inner bg-[#2b2b2b] pointer-events-none select-none border-2 border-[#5c3d2e]/50">
-          
           <div id="nav-carousel" class="w-full h-full relative">
             <img src="img/perrito en adopcion 1.jpg" alt="Rescatado 1" class="nav-slide absolute inset-0 w-full h-full object-cover opacity-100 transition-opacity duration-1000">
             <img src="img/perro en adopcion 2.jpg" alt="Rescatado 2" class="nav-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
@@ -34,39 +32,31 @@
             <img src="img/gato en adopcion 1.jpg" alt="Rescatado 4" class="nav-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
             <img src="img/gato en adopcion 2.jpg" alt="Rescatado 5" class="nav-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
           </div>
-
           <div class="absolute inset-0 bg-gradient-to-r from-black/50 via-transparent to-transparent flex items-end pb-4 pl-4">
             <span class="bg-[#5c3d2e]/90 text-[#f5ebe0] text-sm px-4 py-1.5 rounded-full font-bold shadow-md flex items-center gap-2">
               <span>🐾</span> En adopción
             </span>
           </div>
-
         </div>
       </div>
 
-      <!-- MITAD DERECHA: Marca y Redirecciones -->
+      <!-- MITAD DERECHA: Marca, Enlace a Galería y Redes -->
       <div class="w-1/2 h-full pl-4 flex items-center justify-end space-x-4 sm:space-x-6">
         
         <div class="hidden md:block text-right">
           <span class="block text-[#f5ebe0] text-2xl font-extrabold tracking-wide">Patitas Rescatadas</span>
-          <span class="text-sm text-[#d5bdaf] italic">Fundación de Rescate</span>
+          <a href="galeria.html" class="inline-block mt-2 bg-[#d5bdaf] hover:bg-[#f5ebe0] text-[#5c3d2e] px-4 py-1.5 rounded-full font-bold text-xs shadow-md transition-all">
+            <i class="fas fa-th-large mr-1"></i> Ver Galería Completa
+          </a>
         </div>
 
         <div class="flex items-center space-x-3 sm:space-x-4">
-          <!-- Instagram -->
-          <a href="https://instagram.com/sofii_xoxo" target="_blank" rel="noopener noreferrer" class="w-14 h-14 rounded-full bg-[#d5bdaf] hover:bg-[#f5ebe0] text-[#2b2b2b] flex items-center justify-center transition-all duration-300 shadow-md hover:scale-105">
-            <i class="fab fa-instagram text-2xl"></i>
+          <a href="https://instagram.com/sofii_xoxo" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-[#d5bdaf] hover:bg-[#f5ebe0] text-[#2b2b2b] flex items-center justify-center transition-all shadow-md hover:scale-105">
+            <i class="fab fa-instagram text-xl"></i>
           </a>
-
-          <!-- Facebook -->
-          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-14 h-14 rounded-full bg-[#d5bdaf] hover:bg-[#f5ebe0] text-[#2b2b2b] flex items-center justify-center transition-all duration-300 shadow-md hover:scale-105">
-            <i class="fab fa-facebook-f text-xl"></i>
-          </a>
-
-          <!-- WhatsApp -->
-          <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-full transition-all duration-300 shadow-md hover:scale-105">
-            <i class="fab fa-whatsapp text-2xl"></i>
-            <span class="hidden sm:inline text-base">WhatsApp</span>
+          <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 px-5 rounded-full transition-all shadow-md hover:scale-105">
+            <i class="fab fa-whatsapp text-xl"></i>
+            <span class="hidden sm:inline text-sm">WhatsApp</span>
           </a>
         </div>
 
@@ -75,23 +65,19 @@
     </div>
   </header>
 
-
   <!-- ==================== 2. SECCIÓN PRINCIPAL DEL CARRUSEL INTERACTIVO ==================== -->
   <main class="max-w-4xl mx-auto mt-12 px-4">
-    
     <section class="bg-[#e3d5ca]/90 backdrop-blur-sm rounded-3xl shadow-2xl border-4 border-[#8c5e3c] p-6 relative overflow-hidden">
       
       <div class="text-center mb-6">
         <h2 class="text-3xl font-extrabold text-[#5c3d2e] flex items-center justify-center gap-2">
           <i class="fas fa-paw"></i> Nuestros Rescatados <i class="fas fa-paw"></i>
         </h2>
-        <p class="text-[#7f5539] font-medium text-sm mt-1">Haz clic en cualquier imagen o en "Saber más" para ver su historia completa</p>
+        <p class="text-[#7f5539] font-medium text-sm mt-1">Explora nuestros rescatados destacados o visita la <a href="galeria.html" class="underline font-bold text-[#5c3d2e]">Galería Completa</a></p>
       </div>
 
       <!-- CONTENEDOR DEL CARRUSEL -->
       <div class="relative w-full h-[400px] sm:h-[500px] rounded-2xl overflow-hidden shadow-inner bg-[#2b2b2b]">
-        
-        <!-- SLIDES (5 IMÁGENES) -->
         <div id="main-slides-container" class="w-full h-full relative">
 
           <!-- Slide 0 -->
@@ -102,7 +88,7 @@
                 <h3 class="text-white text-2xl font-bold">Milo</h3>
                 <p class="text-emerald-400 font-semibold text-sm">¡En adopción responsable!</p>
               </div>
-              <button onclick="event.stopPropagation(); openModal(0);" class="bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 transition-all shadow-md">
+              <button onclick="event.stopPropagation(); openModal(0);" class="bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 shadow-md">
                 <span>Saber más</span> <i class="fas fa-paw"></i>
               </button>
             </div>
@@ -116,7 +102,7 @@
                 <h3 class="text-white text-2xl font-bold">Duke</h3>
                 <p class="text-emerald-400 font-semibold text-sm">Busca un hogar activo</p>
               </div>
-              <button onclick="event.stopPropagation(); openModal(1);" class="bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 transition-all shadow-md">
+              <button onclick="event.stopPropagation(); openModal(1);" class="bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 shadow-md">
                 <span>Saber más</span> <i class="fas fa-paw"></i>
               </button>
             </div>
@@ -130,7 +116,7 @@
                 <h3 class="text-white text-2xl font-bold">Toby</h3>
                 <p class="text-emerald-400 font-semibold text-sm">Tranquilo y cariñoso</p>
               </div>
-              <button onclick="event.stopPropagation(); openModal(2);" class="bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 transition-all shadow-md">
+              <button onclick="event.stopPropagation(); openModal(2);" class="bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 shadow-md">
                 <span>Saber más</span> <i class="fas fa-paw"></i>
               </button>
             </div>
@@ -144,7 +130,7 @@
                 <h3 class="text-white text-2xl font-bold">Félix</h3>
                 <p class="text-emerald-400 font-semibold text-sm">Pequeño explorador</p>
               </div>
-              <button onclick="event.stopPropagation(); openModal(3);" class="bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 transition-all shadow-md">
+              <button onclick="event.stopPropagation(); openModal(3);" class="bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 shadow-md">
                 <span>Saber más</span> <i class="fas fa-paw"></i>
               </button>
             </div>
@@ -158,7 +144,7 @@
                 <h3 class="text-white text-2xl font-bold">Michi</h3>
                 <p class="text-emerald-400 font-semibold text-sm">Amante de las siestas</p>
               </div>
-              <button onclick="event.stopPropagation(); openModal(4);" class="bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 transition-all shadow-md">
+              <button onclick="event.stopPropagation(); openModal(4);" class="bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 shadow-md">
                 <span>Saber más</span> <i class="fas fa-paw"></i>
               </button>
             </div>
@@ -166,18 +152,16 @@
 
         </div>
 
-        <!-- FLECHAS DE NAVEGACIÓN EN FORMA DE PATITA -->
+        <!-- FLECHAS -->
         <button id="btn-prev" type="button" class="absolute left-4 top-1/2 -translate-y-1/2 w-14 h-14 bg-[#5c3d2e]/90 hover:bg-[#5c3d2e] text-[#f5ebe0] rounded-full flex items-center justify-center shadow-2xl transition-transform hover:scale-110 z-30 cursor-pointer">
           <i class="fas fa-paw -rotate-90 text-2xl"></i>
         </button>
-
         <button id="btn-next" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 w-14 h-14 bg-[#5c3d2e]/90 hover:bg-[#5c3d2e] text-[#f5ebe0] rounded-full flex items-center justify-center shadow-2xl transition-transform hover:scale-110 z-30 cursor-pointer">
           <i class="fas fa-paw rotate-90 text-2xl"></i>
         </button>
-
       </div>
 
-      <!-- INDICADORES INFERIORES (PUNTOS) -->
+      <!-- INDICADORES -->
       <div id="indicators-container" class="flex justify-center items-center gap-3 mt-5">
         <button type="button" class="indicator-dot w-4 h-4 rounded-full bg-[#8c5e3c] scale-125 transition-all cursor-pointer" onclick="goToSlide(0)"></button>
         <button type="button" class="indicator-dot w-4 h-4 rounded-full bg-[#b08968]/50 transition-all cursor-pointer" onclick="goToSlide(1)"></button>
@@ -187,131 +171,31 @@
       </div>
 
     </section>
-
   </main>
 
-
-  <!-- ==================== 3. MODAL PANTALLA COMPLETA ==================== -->
-  <div id="full-modal" class="fixed inset-0 z-50 bg-black/95 hidden flex flex-col justify-between items-center p-4 sm:p-8 backdrop-blur-md">
-    
-    <button onclick="closeModal()" type="button" class="absolute top-4 right-4 z-50 bg-[#8c5e3c] text-white w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold hover:bg-[#5c3d2e] transition-colors cursor-pointer">
-      <i class="fas fa-times"></i>
-    </button>
-
-    <button onclick="prevModalSlide()" type="button" class="absolute left-4 top-1/2 -translate-y-1/2 z-50 w-16 h-16 bg-[#8c5e3c]/90 hover:bg-[#8c5e3c] text-[#f5ebe0] rounded-full flex items-center justify-center shadow-2xl transition-transform hover:scale-110 cursor-pointer">
-      <i class="fas fa-paw -rotate-90 text-3xl"></i>
-    </button>
-
-    <button onclick="nextModalSlide()" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 z-50 w-16 h-16 bg-[#8c5e3c]/90 hover:bg-[#8c5e3c] text-[#f5ebe0] rounded-full flex items-center justify-center shadow-2xl transition-transform hover:scale-110 cursor-pointer">
-      <i class="fas fa-paw rotate-90 text-3xl"></i>
-    </button>
-
-    <div class="w-full max-w-4xl h-[55vh] flex items-center justify-center my-auto">
-      <img id="modal-img" src="" alt="Mascota en pantalla completa" class="max-w-full max-h-full object-contain rounded-xl shadow-2xl border-2 border-[#8c5e3c]">
-    </div>
-
-    <!-- TARJETA DE DESCRIPCIÓN (CORREGIDO EL ERROR DE ID DUPLICADO) -->
-    <div class="w-full max-w-3xl bg-[#e3d5ca] text-[#222] rounded-2xl p-5 shadow-2xl border-2 border-[#8c5e3c] relative z-40">
-      <div class="flex justify-between items-center mb-2 border-b border-[#b08968] pb-2">
-        <h3 id="modal-name" class="text-2xl font-black text-[#5c3d2e]"></h3>
-        <span class="text-xs bg-[#5c3d2e] text-white px-3 py-1 rounded-full font-bold">Ficha de Adopción</span>
-      </div>
-      
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm text-center font-semibold mb-3">
-        <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]">
-          <span class="block text-xs text-gray-500 font-normal">Tamaño</span>
-          <span id="modal-size" class="text-[#7f5539]"></span>
-        </div>
-        <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]">
-          <span class="block text-xs text-gray-500 font-normal">Edad</span>
-          <span id="modal-age" class="text-[#7f5539]"></span>
-        </div>
-        <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]">
-          <span class="block text-xs text-gray-500 font-normal">Estado de Salud</span>
-          <span id="modal-health" class="text-emerald-700"></span>
-        </div>
-        <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]">
-          <span class="block text-xs text-gray-500 font-normal">Carácter</span>
-          <span id="modal-temperament" class="text-[#7f5539]"></span>
-        </div>
-      </div>
-
-      <p id="modal-desc" class="text-sm text-gray-700 italic text-center"></p>
-    </div>
-
-  </div>
-
-
-  <!-- ==================== 4. SCRIPT COMPLETO DE LÓGICA ==================== -->
+  <!-- SCRIPT -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-
-      // --- A. CARRUSEL AUTOMÁTICO DE LA NAVBAR (3 SEGUNDOS) ---
       const navSlides = document.querySelectorAll('.nav-slide');
       let navIndex = 0;
-
       if (navSlides.length > 0) {
         setInterval(() => {
           navSlides[navIndex].classList.remove('opacity-100');
           navSlides[navIndex].classList.add('opacity-0');
-          
           navIndex = (navIndex + 1) % navSlides.length;
-          
           navSlides[navIndex].classList.remove('opacity-0');
           navSlides[navIndex].classList.add('opacity-100');
         }, 3000);
       }
 
-      // --- B. DATOS DE LOS ANIMALES ---
       window.pets = [
-        {
-          img: 'img/perrito en adopcion 1.jpg',
-          name: 'Milo',
-          size: 'Pequeño',
-          age: '3 Meses',
-          health: 'Vacunado / Desparasitado',
-          temperament: 'Juguetón y tierno',
-          desc: 'Milo fue rescatado de la calle siendo muy bebé. Es muy sociable, le encanta jugar con pelotas y busca una familia amorosa que le dé su primer hogar definitivo.'
-        },
-        {
-          img: 'img/perro en adopcion 2.jpg',
-          name: 'Duke',
-          size: 'Mediano',
-          age: '2 Años',
-          health: 'Castrado / Excelente salud',
-          temperament: 'Activo y leal',
-          desc: 'Duke adora las caminatas al aire libre y estar rodeado de naturaleza. Es perfecto para personas o familias activas a las que les guste pasear.'
-        },
-        {
-          img: 'img/perro adopcion 3.png',
-          name: 'Toby',
-          size: 'Mediano-Pequeño',
-          age: '4 Años',
-          health: 'Sano / Vacunas al día',
-          temperament: 'Tranquilo y mimoso',
-          desc: 'Toby es un perrito muy calmado que disfruta descansar al sol. Ideal para departamentos o casas donde busquen un compañero sereno.'
-        },
-        {
-          img: 'img/gato en adopcion 1.jpg',
-          name: 'Félix',
-          size: 'Pequeño (Gatito)',
-          age: '2 Meses',
-          health: 'Desparasitado',
-          temperament: 'Curioso y amigable',
-          desc: 'Félix es un gatito blanco y negro super curioso. Le encanta explorar rincones nuevos y ronronear apenas lo acaricias.'
-        },
-        {
-          img: 'img/gato en adopcion 2.jpg',
-          name: 'Michi',
-          size: 'Mediano (Adulto)',
-          age: '1.5 Años',
-          health: 'Castrada / Vacunada',
-          temperament: 'Independiente y dulce',
-          desc: 'Michi es una gatita mestiza muy educada. Le gusta descansar en mantas suaves y acompañar pacíficamente mientras trabajas o estudias.'
-        }
+        { img: 'img/perrito en adopcion 1.jpg', name: 'Milo', size: 'Pequeño', age: '3 Meses', health: 'Vacunado / Desparasitado', temperament: 'Juguetón y tierno', desc: 'Milo fue rescatado de la calle siendo muy bebé. Es muy sociable, le encanta jugar con pelotas y busca una familia amorosa.' },
+        { img: 'img/perro en adopcion 2.jpg', name: 'Duke', size: 'Mediano', age: '2 Años', health: 'Castrado / Excelente salud', temperament: 'Activo y leal', desc: 'Duke adora las caminatas al aire libre y estar rodeado de naturaleza. Es perfecto para familias activas.' },
+        { img: 'img/perro adopcion 3.png', name: 'Toby', size: 'Mediano-Pequeño', age: '4 Años', health: 'Sano / Vacunas al día', temperament: 'Tranquilo y mimoso', desc: 'Toby es un perrito muy calmado que disfruta descansar al sol. Ideal para departamentos.' },
+        { img: 'img/gato en adopcion 1.jpg', name: 'Félix', size: 'Pequeño (Gatito)', age: '2 Meses', health: 'Desparasitado', temperament: 'Curioso y amigable', desc: 'Félix es un gatito blanco y negro super curioso. Le encanta explorar rincones nuevos.' },
+        { img: 'img/gato en adopcion 2.jpg', name: 'Michi', size: 'Mediano (Adulto)', age: '1.5 Años', health: 'Castrada / Vacunada', temperament: 'Independiente y dulce', desc: 'Michi es una gatita mestiza muy educada. Le gusta descansar en mantas suaves.' }
       ];
 
-      // --- C. CARRUSEL INTERACTIVO PRINCIPAL ---
       window.currentSlide = 0;
       const mainSlides = document.querySelectorAll('.main-slide');
       const dots = document.querySelectorAll('.indicator-dot');
@@ -349,169 +233,10 @@
         updateMainCarousel();
       };
 
-      // Event Listeners directos para los botones de patitas
       if (btnNext) btnNext.addEventListener('click', window.nextSlide);
       if (btnPrev) btnPrev.addEventListener('click', window.prevSlide);
-
-      // --- D. LÓGICA DEL MODAL ---
-      window.openModal = function(index) {
-        window.currentSlide = index;
-        updateModalContent();
-        document.getElementById('full-modal').classList.remove('hidden');
-      };
-
-      window.closeModal = function() {
-        document.getElementById('full-modal').classList.add('hidden');
-      };
-
-      function updateModalContent() {
-        const pet = window.pets[window.currentSlide];
-        document.getElementById('modal-img').src = pet.img;
-        document.getElementById('modal-name').textContent = pet.name;
-        document.getElementById('modal-size').textContent = pet.size;
-        document.getElementById('modal-age').textContent = pet.age;
-        document.getElementById('modal-health').textContent = pet.health;
-        document.getElementById('modal-temperament').textContent = pet.temperament;
-        document.getElementById('modal-desc').textContent = pet.desc;
-      }
-
-      window.nextModalSlide = function() {
-        window.currentSlide = (window.currentSlide + 1) % window.pets.length;
-        updateModalContent();
-        updateMainCarousel();
-      };
-
-      window.prevModalSlide = function() {
-        window.currentSlide = (window.currentSlide - 1 + window.pets.length) % window.pets.length;
-        updateModalContent();
-        updateMainCarousel();
-      };
-
-      // Inicializa el carrusel en la posición 0
       updateMainCarousel();
-
     });
   </script>
-
-<!-- ==================== SECCIÓN: SOBRE NOSOTROS ==================== -->
-  <section class="max-w-4xl mx-auto mt-12 px-4 mb-16">
-    <div class="bg-[#e3d5ca]/95 backdrop-blur-sm rounded-3xl shadow-2xl border-4 border-[#8c5e3c] p-8 sm:p-12 relative overflow-hidden">
-      
-      <!-- Encabezado de la sección -->
-      <div class="text-center mb-8">
-        <span class="bg-[#8c5e3c] text-[#f5ebe0] text-xs font-extrabold px-4 py-1.5 rounded-full uppercase tracking-widest shadow-sm">
-          Nuestra Historia
-        </span>
-        <h2 class="text-3xl sm:text-4xl font-black text-[#5c3d2e] mt-3 flex items-center justify-center gap-2">
-          <i class="fas fa-heart text-[#b08968]"></i> Sobre Nosotros <i class="fas fa-heart text-[#b08968]"></i>
-        </h2>
-      </div>
-
-      <!-- Contenido de la historia (Tono empático) -->
-      <div class="space-y-6 text-[#4a3b32] text-base sm:text-lg leading-relaxed font-medium">
-        
-        <p class="first-letter:text-5xl first-letter:font-black first-letter:text-[#8c5e3c] first-letter:mr-3 first-letter:float-left">
-          Todo comenzó en el año 2005. Nació desde la profunda sensibilidad al ver las calles colmadas de perritos y gatitos enfrentando el frío, el peligro y el olvido constante. En esos primeros años, un familiar decidió abrir las puertas de su hogar para mantenerlos a salvo, buscando adoptantes de la única forma que existía entonces: de boca en boca, contando su historia con la esperanza de que alguien les diera una oportunidad.
-        </p>
-
-        <p>
-          Sin embargo, la realidad de los animales mestizos siempre ha sido cuesta arriba. Muchas veces invisibles ante los ojos de la sociedad, enfrentaban un destino injusto, muriendo sin conocer la calidez de un hogar definitivo. Aunque aquel refugio temporal era un acto de amor inmenso, sabíamos que un hogar de paso no reemplaza el calor de una verdadera familia.
-        </p>
-
-        <!-- Tarjeta destacada con frase empática -->
-        <div class="bg-[#f5ebe0] border-l-8 border-[#8c5e3c] p-6 rounded-r-2xl shadow-inner my-6">
-          <p class="italic text-[#5c3d2e] font-semibold text-lg">
-            "Un animal callejero vive en constante peligro, expuesto a un mundo frío y solitario, perdiéndose de lo más hermoso que puede tener un ser doméstico: la lealtad incondicional de su propio amo y la seguridad de un hogar donde amar y ser amados."
-          </p>
-        </div>
-
-        <p>
-          Por eso existimos hoy. Transformamos esa lucha de antaño en un puente digital y humano, dándole voz a los que no la tienen. Cada rescate, cada cuidado y cada adopción responsable busca romper esa cadena de indiferencia, asegurando que ningún animal mestizo vuelva a sentirse invisible y que todos puedan encontrar, al fin, el regazo de una familia que los espere para siempre. 🐾
-        </p>
-
-      </div>
-
-    </div>
-  </section>
-
-<!-- ==================== SECCIÓN: REQUISITOS DE ADOPCIÓN (CON CARDS) ==================== -->
-<section class="max-w-4xl mx-auto mt-12 px-4">
-  <div class="bg-[#e3d5ca]/90 backdrop-blur-sm rounded-3xl shadow-2xl border-4 border-[#8c5e3c] p-8">
-    <div class="text-center mb-8">
-      <h2 class="text-3xl font-extrabold text-[#5c3d2e] flex items-center justify-center gap-2">
-        <i class="fas fa-clipboard-list"></i> Pasos para Adoptar <i class="fas fa-paw"></i>
-      </h2>
-      <p class="text-[#7f5539] text-sm font-medium mt-1">Queremos asegurarnos de que cada rescatado llegue al hogar correcto</p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <div class="bg-[#f5ebe0] p-6 rounded-2xl border-2 border-[#b08968] text-center shadow-md">
-        <div class="w-12 h-12 bg-[#8c5e3c] text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">1</div>
-        <h3 class="font-bold text-[#5c3d2e] text-lg mb-2">Entrevista Previa</h3>
-        <p class="text-xs text-gray-700">Conversamos para conocer tu estilo de vida y encontrar a la mascota ideal para ti.</p>
-      </div>
-
-      <div class="bg-[#f5ebe0] p-6 rounded-2xl border-2 border-[#b08968] text-center shadow-md">
-        <div class="w-12 h-12 bg-[#8c5e3c] text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">2</div>
-        <h3 class="font-bold text-[#5c3d2e] text-lg mb-2">Compromiso y Firma</h3>
-        <p class="text-xs text-gray-700">Firma de compromiso de adopción responsable y seguimiento de vacunación/castración.</p>
-      </div>
-
-      <div class="bg-[#f5ebe0] p-6 rounded-2xl border-2 border-[#b08968] text-center shadow-md">
-        <div class="w-12 h-12 bg-[#8c5e3c] text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">3</div>
-        <h3 class="font-bold text-[#5c3d2e] text-lg mb-2">¡Bienvenida a Casa!</h3>
-        <p class="text-xs text-gray-700">Llevas a tu nuevo integrante a casa con su ficha médica completa y mucho amor.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== SECCIÓN: ¿CÓMO AYUDAR? / DONACIONES ==================== -->
-<section class="max-w-4xl mx-auto mt-12 px-4">
-  <div class="bg-[#8c5e3c] text-[#f5ebe0] rounded-3xl shadow-2xl p-8 border-4 border-[#5c3d2e]">
-    <div class="text-center mb-6">
-      <h2 class="text-3xl font-black tracking-wide">¿No puedes adoptar? ¡Puedes ser Padrino o Voluntario!</h2>
-      <p class="text-[#d5bdaf] text-sm mt-2">Hay muchas formas de transformar la vida de un animal callejero</p>
-    </div>
-
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
-      <div class="bg-[#5c3d2e]/60 p-4 rounded-xl border border-[#d5bdaf]/30">
-        <i class="fas fa-box-open text-3xl text-[#d5bdaf] mb-2"></i>
-        <h4 class="font-bold text-base">Donar Alimento</h4>
-        <p class="text-xs text-[#f5ebe0]/80 mt-1">Aceptamos alimento seco o húmedo en nuestro refugio.</p>
-      </div>
-
-      <div class="bg-[#5c3d2e]/60 p-4 rounded-xl border border-[#d5bdaf]/30">
-        <i class="fas fa-hand-holding-heart text-3xl text-[#d5bdaf] mb-2"></i>
-        <h4 class="font-bold text-base">Hogar de Tránsito</h4>
-        <p class="text-xs text-[#f5ebe0]/80 mt-1">Cuida a un animal temporalmente mientras encuentra hogar.</p>
-      </div>
-
-      <div class="bg-[#5c3d2e]/60 p-4 rounded-xl border border-[#d5bdaf]/30">
-        <i class="fas fa-coins text-3xl text-[#d5bdaf] mb-2"></i>
-        <h4 class="font-bold text-base">Aporte Económico</h4>
-        <p class="text-xs text-[#f5ebe0]/80 mt-1">Ayúdanos a costear veterinarios y castraciones.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== FOOTER / PIE DE PÁGINA INSTITUCIONAL ==================== -->
-<footer class="w-full bg-[#5c3d2e] text-[#f5ebe0] mt-16 border-t-4 border-[#8c5e3c] py-8">
-  <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
-    <div>
-      <h3 class="text-xl font-black">Patitas Rescatadas</h3>
-      <p class="text-xs text-[#d5bdaf] mt-1">Fundación sin fines de lucro desde 2005. Todos los derechos reservados.</p>
-    </div>
-
-    <div class="flex items-center gap-4">
-      <a href="https://instagram.com" class="text-[#d5bdaf] hover:text-white text-xl"><i class="fab fa-instagram"></i></a>
-      <a href="https://facebook.com" class="text-[#d5bdaf] hover:text-white text-xl"><i class="fab fa-facebook"></i></a>
-      <a href="https://wa.me/1234567890" class="text-[#d5bdaf] hover:text-white text-xl"><i class="fab fa-whatsapp"></i></a>
-    </div>
-  </div>
-</footer>
-
-
 </body>
 </html>

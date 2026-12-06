@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Rescatados - Patitas Rescatadas</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    .bg-patitas-pattern {
+      background-color: #f5ebe0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 100 100'%3E%3Cg fill='%23b08968' fill-opacity='0.15'%3E%3Cpath d='M20 30c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm12 0c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm-18 14c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm24 0c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm-12 4c-5.5 0-10 4.5-10 10 0 6.5 7 13 10 15 3-2 10-8.5 10-15 0-5.5-4.5-10-10-10z'/%3E%3Cpath d='M70 70c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm12 0c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm-18 14c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm24 0c-2.2 0-4 2.7-4 6s1.8 6 4 6 4-2.7 4-6-1.8-6-4-6zm-12 4c-5.5 0-10 4.5-10 10 0 6.5 7 13 10 15 0-5.5-4.5-10-10-10z' transform='rotate(25 70 80)'/%3E%3C/g%3E%3C/svg%3E");
+    }
+  </style>
+</head>
+<body class="bg-patitas-pattern min-h-screen font-sans text-gray-800 pb-16">
+
+  <!-- NAVBAR / ENCABEZADO DE GALERÍA -->
+  <header class="w-full bg-[#8c5e3c] border-b-4 border-[#5c3d2e] shadow-xl py-6 px-6">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-[#f5ebe0] flex items-center gap-2">
+          <i class="fas fa-paw"></i> Galería de Rescatados
+        </h1>
+        <p class="text-sm text-[#d5bdaf]">Conoce a todos los animalitos que buscan un hogar</p>
+      </div>
+      <a href="index.html" class="bg-[#d5bdaf] hover:bg-[#f5ebe0] text-[#5c3d2e] font-bold px-5 py-2.5 rounded-full shadow-md transition-all flex items-center gap-2 text-sm">
+        <i class="fas fa-arrow-left"></i> Volver al Inicio
+      </a>
+    </div>
+  </header>
+
+  <!-- GRILLA DE 3 COLUMNAS POR 2 FILAS (5 ANIMALES + 1 CUADRO LIBRE) -->
+  <main class="max-w-7xl mx-auto mt-10 px-4">
+    <div class="text-center mb-8">
+      <h2 class="text-3xl font-black text-[#5c3d2e]">Nuestros Pequeños Compañeros</h2>
+      <p class="text-[#7f5539] font-medium text-sm mt-1">Cada uno cuenta con una historia única de superación y amor</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Tarjeta 1: Milo -->
+      <div class="bg-[#e3d5ca] rounded-3xl overflow-hidden shadow-xl border-4 border-[#8c5e3c] flex flex-col justify-between">
+        <div class="h-64 overflow-hidden relative bg-[#3b2a1a]">
+          <img src="img/perrito en adopcion 1.jpg" alt="Milo" class="w-full h-full object-cover">
+          <span class="absolute top-3 right-3 bg-[#5c3d2e] text-white text-xs font-bold px-3 py-1 rounded-full">Adopción</span>
+        </div>
+        <div class="p-6 flex flex-col flex-grow justify-between">
+          <div>
+            <h3 class="text-2xl font-black text-[#5c3d2e] mb-2">Milo</h3>
+            <div class="grid grid-cols-2 gap-2 text-xs font-semibold mb-3">
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Tamaño:</span> Pequeño</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Edad:</span> 3 Meses</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Salud:</span> Vacunado</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Carácter:</span> Juguetón</div>
+            </div>
+            <p class="text-xs text-gray-700 italic">"Milo fue rescatado de la calle siendo muy bebé. Es muy sociable y le encanta jugar con pelotas."</p>
+          </div>
+          <a href="https://wa.me/1234567890?text=Hola,%20quiero%20adoptar%20a%20Milo" target="_blank" class="mt-4 block text-center bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white font-bold py-2.5 rounded-full text-sm shadow transition-all">
+            <i class="fab fa-whatsapp mr-1"></i> Adoptar a Milo
+          </a>
+        </div>
+      </div>
+
+      <!-- Tarjeta 2: Duke -->
+      <div class="bg-[#e3d5ca] rounded-3xl overflow-hidden shadow-xl border-4 border-[#8c5e3c] flex flex-col justify-between">
+        <div class="h-64 overflow-hidden relative bg-[#3b2a1a]">
+          <img src="img/perro en adopcion 2.jpg" alt="Duke" class="w-full h-full object-cover">
+          <span class="absolute top-3 right-3 bg-[#5c3d2e] text-white text-xs font-bold px-3 py-1 rounded-full">Adopción</span>
+        </div>
+        <div class="p-6 flex flex-col flex-grow justify-between">
+          <div>
+            <h3 class="text-2xl font-black text-[#5c3d2e] mb-2">Duke</h3>
+            <div class="grid grid-cols-2 gap-2 text-xs font-semibold mb-3">
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Tamaño:</span> Mediano</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Edad:</span> 2 Años</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Salud:</span> Castrado</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Carácter:</span> Activo</div>
+            </div>
+            <p class="text-xs text-gray-700 italic">"Duke adora las caminatas al aire libre y estar rodeado de naturaleza. Perfecto para familias activas."</p>
+          </div>
+          <a href="https://wa.me/1234567890?text=Hola,%20quiero%20adoptar%20a%20Duke" target="_blank" class="mt-4 block text-center bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white font-bold py-2.5 rounded-full text-sm shadow transition-all">
+            <i class="fab fa-whatsapp mr-1"></i> Adoptar a Duke
+          </a>
+        </div>
+      </div>
+
+      <!-- Tarjeta 3: Toby -->
+      <div class="bg-[#e3d5ca] rounded-3xl overflow-hidden shadow-xl border-4 border-[#8c5e3c] flex flex-col justify-between">
+        <div class="h-64 overflow-hidden relative bg-[#3b2a1a]">
+          <img src="img/perro adopcion 3.png" alt="Toby" class="w-full h-full object-cover">
+          <span class="absolute top-3 right-3 bg-[#5c3d2e] text-white text-xs font-bold px-3 py-1 rounded-full">Adopción</span>
+        </div>
+        <div class="p-6 flex flex-col flex-grow justify-between">
+          <div>
+            <h3 class="text-2xl font-black text-[#5c3d2e] mb-2">Toby</h3>
+            <div class="grid grid-cols-2 gap-2 text-xs font-semibold mb-3">
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Tamaño:</span> Mediano</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Edad:</span> 4 Años</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Salud:</span> Sano</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Carácter:</span> Tranquilo</div>
+            </div>
+            <p class="text-xs text-gray-700 italic">"Toby es un perrito muy calmado que disfruta descansar al sol. Ideal para departamentos."</p>
+          </div>
+          <a href="https://wa.me/1234567890?text=Hola,%20quiero%20adoptar%20a%20Toby" target="_blank" class="mt-4 block text-center bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white font-bold py-2.5 rounded-full text-sm shadow transition-all">
+            <i class="fab fa-whatsapp mr-1"></i> Adoptar a Toby
+          </a>
+        </div>
+      </div>
+
+      <!-- Tarjeta 4: Félix -->
+      <div class="bg-[#e3d5ca] rounded-3xl overflow-hidden shadow-xl border-4 border-[#8c5e3c] flex flex-col justify-between">
+        <div class="h-64 overflow-hidden relative bg-[#3b2a1a]">
+          <img src="img/gato en adopcion 1.jpg" alt="Félix" class="w-full h-full object-cover">
+          <span class="absolute top-3 right-3 bg-[#5c3d2e] text-white text-xs font-bold px-3 py-1 rounded-full">Adopción</span>
+        </div>
+        <div class="p-6 flex flex-col flex-grow justify-between">
+          <div>
+            <h3 class="text-2xl font-black text-[#5c3d2e] mb-2">Félix</h3>
+            <div class="grid grid-cols-2 gap-2 text-xs font-semibold mb-3">
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Tamaño:</span> Pequeño</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Edad:</span> 2 Meses</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Salud:</span> Desparasitado</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Carácter:</span> Curioso</div>
+            </div>
+            <p class="text-xs text-gray-700 italic">"Félix es un gatito blanco y negro super curioso. Le encanta explorar rincones নতুন."</p>
+          </div>
+          <a href="https://wa.me/1234567890?text=Hola,%20quiero%20adoptar%20a%20Félix" target="_blank" class="mt-4 block text-center bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white font-bold py-2.5 rounded-full text-sm shadow transition-all">
+            <i class="fab fa-whatsapp mr-1"></i> Adoptar a Félix
+          </a>
+        </div>
+      </div>
+
+      <!-- Tarjeta 5: Michi -->
+      <div class="bg-[#e3d5ca] rounded-3xl overflow-hidden shadow-xl border-4 border-[#8c5e3c] flex flex-col justify-between">
+        <div class="h-64 overflow-hidden relative bg-[#3b2a1a]">
+          <img src="img/gato en adopcion 2.jpg" alt="Michi" class="w-full h-full object-cover">
+          <span class="absolute top-3 right-3 bg-[#5c3d2e] text-white text-xs font-bold px-3 py-1 rounded-full">Adopción</span>
+        </div>
+        <div class="p-6 flex flex-col flex-grow justify-between">
+          <div>
+            <h3 class="text-2xl font-black text-[#5c3d2e] mb-2">Michi</h3>
+            <div class="grid grid-cols-2 gap-2 text-xs font-semibold mb-3">
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Tamaño:</span> Mediano</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Edad:</span> 1.5 Años</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Salud:</span> Castrada</div>
+              <div class="bg-[#f5ebe0] p-2 rounded-lg border border-[#b08968]"><span>Carácter:</span> Dulce</div>
+            </div>
+            <p class="text-xs text-gray-700 italic">"Michi es una gatita mestiza muy educada. Le gusta descansar en mantas suaves."</p>
+          </div>
+          <a href="https://wa.me/1234567890?text=Hola,%20quiero%20adoptar%20a%20Michi" target="_blank" class="mt-4 block text-center bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white font-bold py-2.5 rounded-full text-sm shadow transition-all">
+            <i class="fab fa-whatsapp mr-1"></i> Adoptar a Michi
+          </a>
+        </div>
+      </div>
+
+      <!-- Tarjeta 6: Cuadro libre / Próximo Rescate a futuro (Cute e informativo) -->
+      <div class="bg-[#f5ebe0] rounded-3xl overflow-hidden shadow-xl border-4 border-dashed border-[#8c5e3c] p-6 flex flex-col justify-between text-center">
+        <div class="my-auto py-4">
+          <div class="w-20 h-20 bg-[#8c5e3c] text-[#f5ebe0] rounded-full flex items-center justify-center text-3xl mx-auto mb-4 shadow-md animate-pulse">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3 class="text-2xl font-black text-[#5c3d2e] mb-2">¡Próximo Rescate!</h3>
+          <p class="text-xs sm:text-sm text-[#7f5539] font-medium leading-relaxed px-2">
+            "Este espacio está reservado para el próximo peludito que pronto encontrará refugio con nosotros. ¿Quieres saber quién viene en camino o colaborar?"
+          </p>
+        </div>
+        <a href="https://wa.me/1234567890?text=Hola,%20quiero%20consultar%20sobre%20los%20próximos%20rescates" target="_blank" class="mt-4 block text-center bg-[#8c5e3c] hover:bg-[#5c3d2e] text-white font-bold py-3 rounded-full text-sm shadow-md transition-all">
+          <i class="fab fa-whatsapp mr-1"></i> Consultar por WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="w-full bg-[#5c3d2e] text-[#f5ebe0] mt-16 border-t-4 border-[#8c5e3c] py-8">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h3 class="text-xl font-black">Patitas Rescatadas</h3>
+      <p class="text-xs text-[#d5bdaf] mt-1">Fundación sin fines de lucro desde 2005. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
